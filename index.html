@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0f0a">
+  <title>Billable Hours: Business Case Game for Consulting &amp; Audit</title>
+  <link rel="canonical" href="https://billablehoursgame.com/">
+  <meta name="description" content="Billable Hours is a free retro business case game. Solve consulting and audit cases in 2 minutes, earn XP, get promoted or get fired. New case every day.">
+  <!-- Google shows the site icon next to results: it must be a multiple of 48 px -->
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="144x144" href="img/icon-144.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="apple-touch-icon" href="img/icon-180.png">
+  <!-- Preview when the link is shared (WhatsApp, X, LinkedIn, iMessage...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Billable Hours">
+  <meta property="og:title" content="Billable Hours: Business Case Game for Consulting &amp; Audit">
+  <meta property="og:description" content="Billable Hours is a free retro business case game. Solve consulting and audit cases in 2 minutes, earn XP, get promoted or get fired. New case every day.">
+  <meta property="og:url" content="https://billablehoursgame.com/">
+  <meta property="og:image" content="https://billablehoursgame.com/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Billable Hours, the business case game: consulting and audit, play free">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Billable Hours: Business Case Game for Consulting &amp; Audit">
+  <meta name="twitter:description" content="Billable Hours is a free retro business case game. Solve consulting and audit cases in 2 minutes, earn XP, get promoted or get fired. New case every day.">
+  <meta name="twitter:image" content="https://billablehoursgame.com/img/og-image.png">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Tells search engines what this page is -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Billable Hours",
+    "alternateName": ["Billable Hours Game", "billablehoursgame.com"],
+    "url": "https://billablehoursgame.com/"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Billable Hours",
+    "url": "https://billablehoursgame.com/",
+    "image": "https://billablehoursgame.com/img/og-image.png",
+    "description": "Billable Hours is a free retro business case game. Solve consulting and audit cases in 2 minutes, earn XP, get promoted or get fired. New case every day.",
+    "genre": ["Simulation", "Puzzle", "Educational"],
+    "gamePlatform": "Web browser",
+    "applicationCategory": "Game",
+    "operatingSystem": "Any",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</head>
+<body>
+  <main id="app"></main>
+  <noscript>
+    <h1>Billable Hours: Business Case Game for Consulting &amp; Audit</h1>
+    <p>Billable Hours is a free retro business case game. Solve consulting and audit cases in 2 minutes, earn XP, get promoted or get fired. New case every day. Turn on JavaScript to play.</p>
+  </noscript>
+
+  <!-- Order matters: config first, then engine core, then data, then the rest. -->
+  <script src="config.js"></script>
+  <script src="engine/core.js"></script>
+  <script src="engine/pixel.js"></script>
+  <script src="texts/en.js"></script>
+  <script src="data/rules.js"></script>
+  <script src="data/worlds/consulting.js"></script>
+  <script src="data/worlds/audit.js"></script>
+  <script src="data/worlds/ib.js"></script>
+  <script src="data/worlds/ma.js"></script>
+  <script src="data/art/sprites.js"></script>
+  <script src="data/art/locations.js"></script>
+  <script src="data/art/avatar-parts.js"></script>
+  <script src="data/cases/consulting-bean-and-gone.js"></script>
+  <script src="data/cases/consulting-gains-losses.js"></script>
+  <script src="data/cases/consulting-bull-and-bao.js"></script>
+  <script src="data/cases/consulting-press-release.js"></script>
+  <script src="data/cases/consulting-kale-street.js"></script>
+  <script src="data/cases/audit-sole-survivor.js"></script>
+  <script src="data/cases/audit-plug-pray.js"></script>
+  <script src="data/cases/audit-proof-positive.js"></script>
+  <script src="data/cases/audit-brake-even.js"></script>
+  <script src="data/cases/audit-saddle-debt.js"></script>
+  <script src="engine/storage.js"></script>
+  <script src="engine/career.js"></script>
+  <script src="engine/audio.js"></script>
+  <script src="engine/avatar.js"></script>
+  <script src="engine/ui.js"></script>
+  <script src="engine/cover.js"></script>
+  <script src="engine/scenes.js"></script>
+  <script src="engine/game.js"></script>
+  <script src="engine/share.js"></script>
+  <script src="engine/screens.js"></script>
+  <script src="engine/validate.js"></script>
+  <script src="engine/record.js"></script>
+  <script src="engine/main.js"></script>
+  <!-- Stats (GoatCounter, no cookies). If it fails to load, the game doesn't notice. -->
+  <script>
+    if (BH.config.stats && !BH.record.on) {
+      const s = document.createElement('script');
+      s.async = true;
+      s.src = 'engine/vendor/goatcounter.js';
+      s.dataset.goatcounter = BH.config.stats;
+      document.body.append(s);
+    }
+  </script>
+</body>
+</html>
